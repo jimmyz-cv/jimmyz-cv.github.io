@@ -103,11 +103,10 @@ footer {
   .dated .yr, .collab .who { flex: none; }
 }
 
-/* Highlighted publications */
+/* Highlighted publications: shaded box bleeds into the margin so bullets line up with the list below */
 .highlight {
   background: #fff8db;
   border-radius: 6px;
-  padding: 14px 18px 4px;
-  margin: 0 0 20px;
+  padding: 12px 16px 2px;
+  margin: 0 -16px 12px;
 }
-.highlight h3 { margin: 0 0 8px; color: #7a6200; }
