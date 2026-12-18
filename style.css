@@ -95,3 +95,10 @@ footer {
   header img { width: 140px; height: 140px; }
   .links { justify-content: center; }
 }
+
+/* Collaborators */
+.collab .who { flex: 0 0 240px; }
+@media (max-width: 560px) {
+  .dated li { flex-direction: column; gap: 0; }
+  .dated .yr, .collab .who { flex: none; }
+}
