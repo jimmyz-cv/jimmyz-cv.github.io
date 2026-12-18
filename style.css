@@ -102,3 +102,12 @@ footer {
   .dated li { flex-direction: column; gap: 0; }
   .dated .yr, .collab .who { flex: none; }
 }
+
+/* Highlighted publications */
+.highlight {
+  background: #fff8db;
+  border-radius: 6px;
+  padding: 14px 18px 4px;
+  margin: 0 0 20px;
+}
+.highlight h3 { margin: 0 0 8px; color: #7a6200; }
